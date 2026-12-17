@@ -22,7 +22,6 @@ All names, clients and brands in this repo are made up.
 
 States: add `?state=empty` or `?state=overloaded` to the address, or use the links at the foot of the page. Filters are kept in the address, so a view can be shared. No data fields were added.
 
-**AI use:** built with an AI tool (Claude), which wrote the code and notes.
 
 ## Your task
 
